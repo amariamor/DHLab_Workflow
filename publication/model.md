@@ -29,12 +29,25 @@
 ![Tropy 1](../images/tropy_1.jpeg)
 
 ## Draw.io 
-### A conceptual data model visualizing the four entities was created using draw.io extension inside VSC.
+### Allows the visual representation of entities and the relationship between them
+
+### A conceptual data model visualizing the four entities was created using draw.io extension inside VSC
 - WORK: represents the literary work 
 - EDITION: represents the published edition of a work
 - MOTIF: represents the motifs depicted on the book covers
 - COLOR: represents the main colors on a cover
 
+![draw.io](../images/DHLab_data_model_drawio.png)
+### 
+### Advantages: 
++ User friedly, easy to use navigation
++ Visually clear presentation of entities and their relationship
++ Relationship 
++ Diagrams can be easily modified and exported 
+
+### Disadvantages:
+- The diagram is a visual representation, not a database 
+- Complex big models can be confusing 
 
 
 
