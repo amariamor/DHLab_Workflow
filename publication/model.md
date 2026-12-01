@@ -22,4 +22,19 @@
 - Works rather for a small scale
 
 ## Tropy 
-### Additionally [Tropy](https://tropy.org/) , a tool for management and documentation of pictures was used.\ Tropy extends Excel, by focusing specifically on images.
+### Additionally [Tropy](https://tropy.org/) , a tool for management and documentation of pictures was used. Tropy extends Excel, by focusing specifically on images.
+- Metadata can be directly connected to its image 
+- Tags can be set for categorization
+  
+![Tropy 1](../images/tropy_1.jpeg)
+
+## Draw.io 
+### A conceptual data model visualizing the four entities was created using draw.io extension inside VSC.
+- WORK: represents the literary work 
+- EDITION: represents the published edition of a work
+- MOTIF: represents the motifs depicted on the book covers
+- COLOR: represents the main colors on a cover
+
+
+
+
