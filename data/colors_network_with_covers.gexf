@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:viz="http://www.gexf.net/1.2draft/viz" version="1.2">
+  <graph mode="static" defaultedgetype="undirected">
+    <attributes class="node" mode="static">
+      <attribute id="0" title="Type" type="string" />
+      <attribute id="1" title="Work_ID" type="string" />
+      <attribute id="2" title="Original_Title" type="string" />
+      <attribute id="3" title="Author" type="string" />
+      <attribute id="4" title="Edition_Year" type="string" />
+      <attribute id="5" title="Country" type="string" />
+      <attribute id="6" title="Language" type="string" />
+      <attribute id="7" title="Color" type="color" />
+    <attribute id="8" title="Cover_Image_URL" type="string" /></attributes>
+    <nodes>
+      <node id="W01E01" label="Преступление и наказание">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W01" />
+          <attvalue for="2" value="Преступление и наказание" />
+          <attvalue for="3" value="Фёдор Михайлович Достоевский" />
+          <attvalue for="4" value="2011" />
+          <attvalue for="5" value="Russia" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W01E01.jpg" /></attvalues>
+      </node>
+      <node id="W01E02" label="Преступление и наказание">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W01" />
+          <attvalue for="2" value="Преступление и наказание" />
+          <attvalue for="3" value="Фёдор Михайлович Достоевский" />
+          <attvalue for="4" value="1988" />
+          <attvalue for="5" value="USSR" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W01E02.jpg" /></attvalues>
+      </node>
+      <node id="W01E03" label="Schuld und Sühne">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W01" />
+          <attvalue for="2" value="Преступление и наказание" />
+          <attvalue for="3" value="Фёдор Михайлович Достоевский" />
+          <attvalue for="4" value="2026" />
+          <attvalue for="5" value="Germany" />
+          <attvalue for="6" value="german" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W01E03.jpg" /></attvalues>
+      </node>
+      <node id="W02E01" label="Война и мир">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W02" />
+          <attvalue for="2" value="Война и мир" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="2026" />
+          <attvalue for="5" value="Russia" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W02E01.png" /></attvalues>
+      </node>
+      <node id="W02E02" label="Krieg und Frieden">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W02" />
+          <attvalue for="2" value="Война и мир" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="2000" />
+          <attvalue for="5" value="Germany" />
+          <attvalue for="6" value="german" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W02E02.jpg" /></attvalues>
+      </node>
+      <node id="W02E03" label="La Guerre et la Paix">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W02" />
+          <attvalue for="2" value="Война и мир" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="2002" />
+          <attvalue for="5" value="France" />
+          <attvalue for="6" value="french" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W02E03.jpg" /></attvalues>
+      </node>
+      <node id="W03E01" label="Анна Каренина">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W03" />
+          <attvalue for="2" value="Анна Каренина" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="2018" />
+          <attvalue for="5" value="Russia" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W03E01.jpg" /></attvalues>
+      </node>
+      <node id="W03E02" label="Anna Karenina">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W03" />
+          <attvalue for="2" value="Анна Каренина" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="1950" />
+          <attvalue for="5" value="USA" />
+          <attvalue for="6" value="english" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W03E02.jpg" /></attvalues>
+      </node>
+      <node id="W03E03" label="Anna Karenina">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W03" />
+          <attvalue for="2" value="Анна Каренина" />
+          <attvalue for="3" value="Лев Николаевич Толстой" />
+          <attvalue for="4" value="2012" />
+          <attvalue for="5" value="Germany" />
+          <attvalue for="6" value="german" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W03E03.jpg" /></attvalues>
+      </node>
+      <node id="W04E01" label="Мастер и Маргарита">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W04" />
+          <attvalue for="2" value="Мастер и Маргарита" />
+          <attvalue for="3" value="Михаил Афанасьевич Булгаков" />
+          <attvalue for="4" value="2025" />
+          <attvalue for="5" value="Russia" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W04E01.jpg" /></attvalues>
+      </node>
+      <node id="W04E02" label="Der Meister und Margarita">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W04" />
+          <attvalue for="2" value="Мастер и Маргарита" />
+          <attvalue for="3" value="Михаил Афанасьевич Булгаков" />
+          <attvalue for="4" value="2020" />
+          <attvalue for="5" value="Germany" />
+          <attvalue for="6" value="german" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W04E02.jpg" /></attvalues>
+      </node>
+      <node id="W04E03" label="Le Maître et Marguerite">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W04" />
+          <attvalue for="2" value="Мастер и Маргарита" />
+          <attvalue for="3" value="Михаил Афанасьевич Булгаков" />
+          <attvalue for="4" value="1991" />
+          <attvalue for="5" value="France" />
+          <attvalue for="6" value="french" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W04E03.jpg" /></attvalues>
+      </node>
+      <node id="W05E01" label="Евгений Онегин">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W05" />
+          <attvalue for="2" value="Евгений Онегин" />
+          <attvalue for="3" value="Александр Сергеевич Пушкин" />
+          <attvalue for="4" value="1983" />
+          <attvalue for="5" value="USSR" />
+          <attvalue for="6" value="russian" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W05E01.jpg" /></attvalues>
+      </node>
+      <node id="W05E02" label="Jewgeni Onegin">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W05" />
+          <attvalue for="2" value="Евгений Онегин" />
+          <attvalue for="3" value="Александр Сергеевич Пушкин" />
+          <attvalue for="4" value="1999" />
+          <attvalue for="5" value="Germany" />
+          <attvalue for="6" value="deutsch" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W05E02.jpg" /></attvalues>
+      </node>
+      <node id="W05E03" label="Eugene Onegin">
+        <attvalues>
+          <attvalue for="0" value="Edition" />
+          <attvalue for="1" value="W05" />
+          <attvalue for="2" value="Евгений Онегин" />
+          <attvalue for="3" value="Александр Сергеевич Пушкин" />
+          <attvalue for="4" value="2008" />
+          <attvalue for="5" value="UK, USA" />
+          <attvalue for="6" value="english" />
+        <attvalue for="8" value="https://raw.githubusercontent.com/amariamor/DHLab_Test/main/images/W05E03.jpg" /></attvalues>
+      </node>
+      <node id="C_black" label="black">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(35,35,35,1)" /></attvalues>
+      <viz:color r="35" g="35" b="35" a="1.0" /></node>
+      <node id="C_blue" label="blue">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(45,105,190,1)" /></attvalues>
+      <viz:color r="45" g="105" b="190" a="1.0" /></node>
+      <node id="C_cyan" label="cyan">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(0,188,212,1)" /></attvalues>
+      <viz:color r="0" g="188" b="212" a="1.0" /></node>
+      <node id="C_dark blue" label="dark blue">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(25,45,95,1)" /></attvalues>
+      <viz:color r="25" g="45" b="95" a="1.0" /></node>
+      <node id="C_dark gray" label="dark gray">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(85,85,85,1)" /></attvalues>
+      <viz:color r="85" g="85" b="85" a="1.0" /></node>
+      <node id="C_gray" label="gray">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(145,145,145,1)" /></attvalues>
+      <viz:color r="145" g="145" b="145" a="1.0" /></node>
+      <node id="C_green" label="green">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(55,135,80,1)" /></attvalues>
+      <viz:color r="55" g="135" b="80" a="1.0" /></node>
+      <node id="C_neutral" label="neutral">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(190,175,145,1)" /></attvalues>
+      <viz:color r="190" g="175" b="145" a="1.0" /></node>
+      <node id="C_orange" label="orange">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(235,135,45,1)" /></attvalues>
+      <viz:color r="235" g="135" b="45" a="1.0" /></node>
+      <node id="C_red" label="red">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(205,45,55,1)" /></attvalues>
+      <viz:color r="205" g="45" b="55" a="1.0" /></node>
+      <node id="C_white" label="white">
+        <attvalues>
+          <attvalue for="0" value="Color" />
+          <attvalue for="7" value="rgba(238,238,238,1)" /></attvalues>
+      <viz:color r="238" g="238" b="238" a="1.0" /></node>
+    </nodes>
+    <edges>
+      <edge id="0" source="W05E03" target="C_white" />
+      <edge id="1" source="W01E03" target="C_red" />
+      <edge id="2" source="W03E01" target="C_red" />
+      <edge id="3" source="W03E03" target="C_red" />
+      <edge id="4" source="W04E01" target="C_red" />
+      <edge id="5" source="W04E02" target="C_red" />
+      <edge id="6" source="W04E03" target="C_red" />
+      <edge id="7" source="W05E03" target="C_red" />
+      <edge id="8" source="W02E01" target="C_orange" />
+      <edge id="9" source="W02E02" target="C_orange" />
+      <edge id="10" source="W02E03" target="C_orange" />
+      <edge id="11" source="W03E01" target="C_orange" />
+      <edge id="12" source="W04E01" target="C_orange" />
+      <edge id="13" source="W05E01" target="C_orange" />
+      <edge id="14" source="W04E02" target="C_neutral" />
+      <edge id="15" source="W04E03" target="C_neutral" />
+      <edge id="16" source="W05E02" target="C_neutral" />
+      <edge id="17" source="W01E02" target="C_green" />
+      <edge id="18" source="W03E02" target="C_green" />
+      <edge id="19" source="W03E03" target="C_green" />
+      <edge id="20" source="W01E01" target="C_gray" />
+      <edge id="21" source="W03E02" target="C_gray" />
+      <edge id="22" source="W03E03" target="C_gray" />
+      <edge id="23" source="W05E02" target="C_gray" />
+      <edge id="24" source="W01E01" target="C_dark gray" />
+      <edge id="25" source="W02E01" target="C_dark blue" />
+      <edge id="26" source="W04E01" target="C_cyan" />
+      <edge id="27" source="W02E02" target="C_blue" />
+      <edge id="28" source="W05E02" target="C_blue" />
+      <edge id="29" source="W04E02" target="C_black" />
+      <edge id="30" source="W04E03" target="C_black" />
+      <edge id="31" source="W05E03" target="C_black" />
+    </edges>
+  </graph>
+</gexf>
