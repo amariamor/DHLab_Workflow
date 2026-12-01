@@ -1,5 +1,6 @@
 # Concept and Data Model
-## Excel\ First metadata was collected in a Excel spreadsheet with four main tabs: Book_Data, Edition_Data, Cover_Motiv and Cover_Color  
+## Excel 
+## First metadata was collected in a Excel spreadsheet with four main tabs: Book_Data, Edition_Data, Cover_Motiv and Cover_Color  
 ### 1. Book_Cover: shows the five chosen works: 
 ![Book Data](../images/excel_metadata_1.jpeg)
 ### 2. Edition_Data: contains information for 15 editions as well as their covers, so 3 editions per work: 
