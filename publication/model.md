@@ -9,22 +9,17 @@
 ![Cover_Motiv](../images/excel_metadata_3.jpeg)
 ### 2. Cover_Color: this tab shows the predominant color shades on each cover. The colors are recognized and categorized into color groups using [colorui.io](https://colorui.io/):
 ![Cover_Color](../images/excel_metadata_4.jpeg)
+
 ### Advantages: 
-### + User friedly, doesn’t require special programming knowledge 
-### + Good overview though lines and colons 
-### + Different worksheets for data separation 
-### + Sorting and filtering Data is easy 
++ User friedly, doesn’t require special programming knowledge 
++ Good overview though lines and colons 
++ Different worksheets for data separation 
++ Sorting and filtering Data is easy 
 ### Disadvantages:
-### Spreadsheet not fitting for managing relations 
-### - Requires manual updates
-### - Lacks relational structure 
-### - Works rather for a small scale
+- Spreadsheet not fitting for managing relations 
+- Requires manual updates
+- Lacks relational structure 
+- Works rather for a small scale
 
 ## Tropy 
 ### Additionally [Tropy](https://tropy.org/) , a tool for management and documentation of pictures was used.\ Tropy extends Excel, by focusing specifically on images.
-
-
-
-
-## Tropy
-### 
