@@ -12,7 +12,7 @@ A high degree means that for example a motif is depicted several times
 
 ## 2. Network 
 ### Cover-color network: What color shades connect the covers of various editions of works of literature, and which colors appear most frequently?
-![color network] (images/DHLab_cover_colors_network_gephilite.png)
+![color network](images/DHLab_cover_colors_network_gephilite.png)
 ### Degree centrality 
 ![degree centrality](images/degreecentrality_color.JPG)
 
