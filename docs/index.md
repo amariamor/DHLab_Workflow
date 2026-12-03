@@ -1,5 +1,5 @@
 # Welcome to my DH Lab Workflow!
-# Visual presentation of russian literary classics
+# _Visual presentation of russian literary classics_
 ## Main goal of the workflow:<br> to see how different editions of the same books are visually represented across different regions.
 ### In total 15 editions of 5 works were chosen, namely:<br> Anna Karenina, War and Peace, Crime and Punishment, Eugene Onegin, The Master and Margarita: 
 ![All 15 Covers](images/all_covers.jpeg)
