@@ -26,5 +26,8 @@ Impession on Gephi Lite:
 - Small sample size: allows exploration, not representative for the majority of book covers of the literature works
 - Subjective classification: categorization depends on interpretation 
 - Simlification of a book cover 
-- Network doesn’t show casuality or reason behind the chosen motif and colors 
+- Network doesn’t show casuality or reason behind the chosen motif and colors
+
+  ## Explore the Workflow
+- [Concept and Data Model](model.md)
 
