@@ -47,6 +47,8 @@
 
 ### Disadvantages:
 - The diagram is a visual representation, not a database 
-- Complex big models can be confusing 
+- Complex big models can be confusing
+  
 
-
+## Explore the Workflow
+- [Data Analysis](analysis.md)
